@@ -1,0 +1,14 @@
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.AssemblyInfoInputs.cache
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.AssemblyInfo.cs
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.csproj.CoreCompileInputs.cache
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.exe
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.deps.json
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.runtimeconfig.json
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.dll
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.pdb
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.dll
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\refint\ExpenseTracker.dll
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.pdb
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.genruntimeconfig.cache
+C:\Users\biror\source\repos\ExpenseTracker\ExpenseTracker\obj\Debug\net8.0\ref\ExpenseTracker.dll
